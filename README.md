@@ -1,4 +1,4 @@
-﻿# IA que acumula
+# IA que acumula
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -8,13 +8,13 @@
 
 **[PortuguÃªs](README.md) Â· [English](README.en.md) Â· [EspaÃ±ol](README.es.md)**
 
-[![Seu Jarvis evolui com vocÃª](guia/assets/banner.jpg)](https://inematds.github.io/ia-que-acumula/guia/)
+[![Seu Jarvis evolui com vocÃª](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/
 
 ## O que Ã©
 
 Um Jarvis Ã© um assistente pessoal de IA que vocÃª organiza para o seu trabalho. IA que acumula Ã© um kit de estudo e prÃ¡tica para quem quer comeÃ§ar o prÃ³prio assistente ou melhorar os agentes que jÃ¡ usa. Ele ajuda a guardar instruÃ§Ãµes em arquivos, estudar uma peÃ§a da pasta de um projeto e conferir uma tarefa pequena. Assim, vocÃª pode reaproveitar sua base quando trocar de ferramenta. Os vÃ­deos explicam a ideia antes da parte tÃ©cnica; o exercÃ­cio usa um agente que vocÃª jÃ¡ tenha.
 
-**Guia de uso com os seis vÃ­deos: https://inematds.github.io/ia-que-acumula/guia/**
+**Guia de uso com os seis vÃ­deos: https://linnoff88-dev.github.io/
 
 VersÃ£o: 1.1.0 Â· Python 3.10+ Â· MIT
 

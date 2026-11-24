@@ -2,13 +2,13 @@
 
 **[Português](README.md) · [English](README.en.md) · [Español](README.es.md)**
 
-[![Your Jarvis evolves with you](guia/assets/banner-en.jpg)](https://inematds.github.io/ia-que-acumula/guia/en/)
+[![Your Jarvis evolves with you](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
 
 ## What it is
 
 A Jarvis is a personal AI assistant that you organize for your work. IA que acumula is a study and practice kit for anyone who wants to start their own assistant or improve the agents they already use. It helps you save instructions in files, study one item in a project folder, and check a small task. That way, you can reuse your setup when you switch tools. The videos explain the idea before the technical details; the exercise uses an agent you already have.
 
-**User guide with the six videos: https://inematds.github.io/ia-que-acumula/guia/en/**
+**User guide with the six videos: https://linnoff88-dev.github.io/
 
 Version: 1.1.0 · Python 3.10+ · MIT
 

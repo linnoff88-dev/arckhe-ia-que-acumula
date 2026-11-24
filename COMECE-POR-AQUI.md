@@ -4,7 +4,7 @@ Você vai guardar o contexto do seu trabalho, experimentar uma melhoria por vez 
 
 ## Se está começando
 
-Leia o README. Use a tarefa fictícia para entender objetivo, contexto e conferência. Pergunte ao agente o que cada arquivo faz. Mantenha o primeiro teste pequeno. No portal https://inema.club, a trilha de iniciantes liga os fundamentos ao uso de Claude Code/Codex, ao primeiro projeto e ao INTELECTO.
+Leia o README. Use a tarefa fictícia para entender objetivo, contexto e conferência. Pergunte ao agente o que cada arquivo faz. Mantenha o primeiro teste pequeno. No portal https://ARCKHÉ AI, a trilha de iniciantes liga os fundamentos ao uso de Claude Code/Codex, ao primeiro projeto e ao INTELECTO.
 
 Pedido para usar no agente que você já tem:
 

@@ -1,6 +1,6 @@
 ---
 name: IA que acumula
-description: Sistema visual existente do guia INEMA dark/âmbar com tema claro.
+description: Sistema visual existente do guia ARCKHÉ dark/âmbar com tema claro.
 colors:
   amber: "#E2A23B"
   amber-soft: "#f0c070"
@@ -80,7 +80,7 @@ components:
 
 ## Overview
 
-**Creative North Star: "Guia INEMA dark/âmbar"**
+**Creative North Star: "Guia ARCKHÉ dark/âmbar"**
 
 Documentação do sistema já implementado, preservando o template projetos-landing-guia fixado pelo usuário. Superfícies escuras, títulos geométricos e acentos âmbar organizam textos, imagens explicativas e exercícios; o tema claro mantém os mesmos papéis visuais. A expressão acima descreve o template existente, sem propor uma nova identidade.
 
@@ -88,7 +88,7 @@ Documentação do sistema já implementado, preservando o template projetos-land
 
 - Hierarquia tipográfica Sora/Inter, com monoespaçada nos comandos.
 - Painéis com borda fina, cantos arredondados e imagens grandes.
-- Identidade INEMA.CLUB/PRO e navegação PT/EN/ES persistentes.
+- Identidade ARCKHÉ AI/PRO e navegação PT/EN/ES persistentes.
 
 Fontes: `guia/index.html`, `scripts/template-base.css` e `PRODUCT.md`; capturas existentes em `../output/ia-que-acumula/qa-guia/`. Esta documentação registra código e evidência visual existentes, sem alterar a interface.
 
@@ -100,7 +100,7 @@ Fontes: `guia/index.html`, `scripts/template-base.css` e `PRODUCT.md`; capturas 
 
 ### Secondary
 
-Ciano identifica INEMA.CLUB e o contorno de foco. PRO usa cinza prateado no escuro e âmbar profundo no claro.
+Ciano identifica ARCKHÉ AI e o contorno de foco. PRO usa cinza prateado no escuro e âmbar profundo no claro.
 
 ### Neutral
 
@@ -138,7 +138,7 @@ Cartões de conteúdo têm fundo próprio, borda fina, raio `card` e padding `ca
 
 ### Navigation
 
-Barra sticky no topo, altura de (60px), links de seção secundários, marca com SVG de camadas, INEMA.CLUB/PRO, idiomas, tema e acesso ao GitHub. Até (760px), links de seção somem; até (520px), a barra quebra em duas linhas, com controles distribuídos na segunda. O idioma atual recebe fundo âmbar translúcido e `aria-current`; são links entre páginas, sem tradução dinâmica.
+Barra sticky no topo, altura de (60px), links de seção secundários, marca com SVG de camadas, ARCKHÉ AI/PRO, idiomas, tema e acesso ao GitHub. Até (760px), links de seção somem; até (520px), a barra quebra em duas linhas, com controles distribuídos na segunda. O idioma atual recebe fundo âmbar translúcido e `aria-current`; são links entre páginas, sem tradução dinâmica.
 
 ### Tema
 
@@ -160,8 +160,8 @@ O guia favorece compreensão, com resumo, vídeos e explicação antes da área 
 
 ### Do:
 
-- **Do** preservar o template INEMA dark/âmbar e seu tema claro equivalente.
-- **Do** manter INEMA.CLUB/PRO, seletor PT/EN/ES e controles acessíveis.
+- **Do** preservar o template ARCKHÉ dark/âmbar e seu tema claro equivalente.
+- **Do** manter ARCKHÉ AI/PRO, seletor PT/EN/ES e controles acessíveis.
 - **Do** preservar proporção das imagens, limites de leitura e comandos literais.
 
 ### Don't:

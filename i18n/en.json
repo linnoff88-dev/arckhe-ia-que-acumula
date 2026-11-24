@@ -82,7 +82,7 @@
   "testTitle": "Checking the kit itself",
   "testText": "The seven tests check file preservation, context package, incorporation without execution, safe names, a repository without a README, a symbolic link, and the positive/negative example. The published package was also extracted and run in a clean folder.",
   "sourcesTitle": "Sources and next steps",
-  "sourcesText": "The method and scenarios are Nei Maldaner’s own perspective. INEMA.club brings together public courses and projects; INEMA.PRO organizes learning paths and curation. The six videos were made for the requested channels: Lives11, Lives7, and Lives3, two for each.",
+  "sourcesText": "The method and scenarios are Nei Maldaner’s own perspective. ARCKHÉ AI brings together public courses and projects; ARCKHÉ.PRO organizes learning paths and curation. The six videos were made for the requested channels: Lives11, Lives7, and Lives3, two for each.",
   "executiveFile": "Executive pilot brief (in Portuguese)",
   "startFile": "Getting-started scripts (in Portuguese)",
   "sourceFile": "Sources and limits of the claims (in Portuguese)",

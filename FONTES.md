@@ -2,8 +2,8 @@
 
 Consulta pública realizada em 16/11/2026:
 
-- https://inema.club : a trilha apresenta progressão dos fundamentos até Codex/Claude Code, deploy, INTELECTO e OS Agentes; a área Jarvis conecta cursos e projetos; IA Cultivada apresenta contexto, memória, avaliação e feedback.
-- https://inema.pro : organização do acervo em trilhas, curadoria e progresso; diferencia portal gratuito de ferramentas e conteúdo de assinante.
+- https://ARCKHÉ AI : a trilha apresenta progressão dos fundamentos até Codex/Claude Code, deploy, INTELECTO e OS Agentes; a área Jarvis conecta cursos e projetos; IA Cultivada apresenta contexto, memória, avaliação e feedback.
+- https://ARCKHÉ.pro : organização do acervo em trilhas, curadoria e progresso; diferencia portal gratuito de ferramentas e conteúdo de assinante.
 - Depoimento do Nei: PERFIL-NEI-MALDANER.md no wifi, filosofia de construir soluções e acumular conceitos em camadas.
 
 Interpretação autoral: ensino preso a copiar passos perde utilidade quando a ferramenta muda; cultivar um sistema próprio pode preservar aprendizado e reduzir dependência. Isso não significa programar cada biblioteca ou treinar modelo do zero.

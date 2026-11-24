@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Kit INEMA: contexto portátil, incorporação revisável e provas. Sem chamadas de rede."""
+"""Kit ARCKHÉ: contexto portátil, incorporação revisável e provas. Sem chamadas de rede."""
 import argparse
 import hashlib
 import json

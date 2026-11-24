@@ -389,17 +389,17 @@
     }
   ],
   "narrative": {
-    "northStar": "Guia INEMA dark/âmbar",
+    "northStar": "Guia ARCKHÉ dark/âmbar",
     "overview": "Documentação do sistema já implementado, preservando o template projetos-landing-guia fixado pelo usuário. Superfícies escuras, títulos geométricos e acentos âmbar organizam textos, imagens explicativas e exercícios; o tema claro mantém os mesmos papéis visuais. A expressão acima descreve o template existente, sem propor uma nova identidade.",
     "keyCharacteristics": [
       "Hierarquia tipográfica Sora/Inter, com monoespaçada nos comandos.",
       "Painéis com borda fina, cantos arredondados e imagens grandes.",
-      "Identidade INEMA.CLUB/PRO e navegação PT/EN/ES persistentes."
+      "Identidade ARCKHÉ AI/PRO e navegação PT/EN/ES persistentes."
     ],
     "rules": [],
     "dos": [
-      "**Do** preservar o template INEMA dark/âmbar e seu tema claro equivalente.",
-      "**Do** manter INEMA.CLUB/PRO, seletor PT/EN/ES e controles acessíveis.",
+      "**Do** preservar o template ARCKHÉ dark/âmbar e seu tema claro equivalente.",
+      "**Do** manter ARCKHÉ AI/PRO, seletor PT/EN/ES e controles acessíveis.",
       "**Do** preservar proporção das imagens, limites de leitura e comandos literais."
     ],
     "donts": [

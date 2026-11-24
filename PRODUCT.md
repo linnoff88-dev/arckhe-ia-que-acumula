@@ -16,7 +16,7 @@ Explicar como conservar aprendizado e desenvolver sistemas de IA próprios com c
 O kit cria arquivos de contexto, cataloga README/licença de um repositório LOCAL sem executá-lo e confere quatro marcas de um exemplo fictício. Não inclui um modelo nem integrações prontas de um Jarvis completo. Cenários depois de 2027 são opinião do Nei. A curva é conceitual, sem datas ou dados medidos. Vídeos somente em português; indicar isso nas páginas EN/ES.
 
 ## Brand Commitments
-Formato INEMA dark/âmbar, tema claro alternativo, nav com INEMA.CLUB e PRO, três idiomas. Reusar o template da skill e as artes geradas na assinatura.
+Formato ARCKHÉ dark/âmbar, tema claro alternativo, nav com ARCKHÉ AI e PRO, três idiomas. Reusar o template da skill e as artes geradas na assinatura.
 
 ## Evidence on Hand
-Sete testes locais e conferência real do pacote extraído. Seis MP4s com QA e revisão visual; gráfico conceitual; ZIP público na release kit-ia-que-acumula-v1.0.0 de inematds/explicavideos. Não inventar resultados de produtividade ou contratações.
+Sete testes locais e conferência real do pacote extraído. Seis MP4s com QA e revisão visual; gráfico conceitual; ZIP público na release kit-ia-que-acumula-v1.0.0 de linnoff88-dev/explicavideos. Não inventar resultados de produtividade ou contratações.
