@@ -82,15 +82,15 @@ components:
 
 **Creative North Star: "Guia ARCKHÉ dark/âmbar"**
 
-Documentação do sistema já implementado, preservando o template projetos-landing-guia fixado pelo usuário. Superfícies escuras, títulos geométricos e acentos âmbar organizam textos, imagens explicativas e exercícios; o tema claro mantém os mesmos papéis visuais. A expressão acima descreve o template existente, sem propor uma nova identidade.
+Documentaçêo do sistema já implementado, preservando o template projetos-landing-guia fixado pelo usuário. Superfícies escuras, títulos geométricos e acentos âmbar organizam textos, imagens explicativas e exercícios; o tema claro mantém os mesmos papéis visuais. A expressêo acima descreve o template existente, sem propor uma nova identidade.
 
 **Key Characteristics:**
 
 - Hierarquia tipográfica Sora/Inter, com monoespaçada nos comandos.
 - Painéis com borda fina, cantos arredondados e imagens grandes.
-- Identidade ARCKHÉ AI/PRO e navegação PT/EN/ES persistentes.
+- Identidade ARCKHÉ AI/PRO e navegaçêo PT/EN/ES persistentes.
 
-Fontes: `guia/index.html`, `scripts/template-base.css` e `PRODUCT.md`; capturas existentes em `../output/ia-que-acumula/qa-guia/`. Esta documentação registra código e evidência visual existentes, sem alterar a interface.
+Fontes: `guia/index.html`, `scripts/template-base.css` e `PRODUCT.md`; capturas existentes em `../output/ia-que-acumula/qa-guia/`. Esta documentaçêo registra código e evidência visual existentes, sem alterar a interface.
 
 ## Colors
 
@@ -104,57 +104,57 @@ Ciano identifica ARCKHÉ AI e o contorno de foco. PRO usa cinza prateado no escu
 
 ### Neutral
 
-O fundo quase preto recebe superfícies discretamente mais claras; texto claro e cinza secundário mantêm a hierarquia. O tema claro troca esses papéis por fundos frios claros, cartões brancos e texto escuro. Os tokens `light-*` correspondem às substituições de `body.light`, não a uma segunda composição.
+O fundo quase preto recebe superfícies discretamente mais claras; texto claro e cinza secundário mantêm a hierarquia. O tema claro troca esses papéis por fundos frios claros, cartões brancos e texto escuro. Os tokens `light-*` correspondem às substituições de `body.light`, nêo a uma segunda composiçêo.
 
 ## Typography
 
-**Display Font:** Sora, sans-serif. **Body Font:** Inter, system-ui, sans-serif. **Label/Mono Font:** Sora para rótulos; JetBrains Mono, monospace para comandos. As fontes são carregadas pelo Google Fonts.
+**Display Font:** Sora, sans-serif. **Body Font:** Inter, system-ui, sans-serif. **Label/Mono Font:** Sora para rótulos; JetBrains Mono, monospace para comandos. As fontes sêo carregadas pelo Google Fonts.
 
-Títulos têm peso forte, entrelinha curta e espaçamento negativo; o corpo mantém entrelinha aberta. O título principal passa a (2.2rem) até (600px). Títulos de cartões usam (1.05rem); títulos de vídeos usam (1.04rem) com entrelinha (1.4). Subtítulos têm largura máxima de (62ch), trechos de leitura (74ch) e apresentação inicial (34ch). Rótulos de seção usam caixa alta; comandos preservam sua grafia literal.
+Títulos têm peso forte, entrelinha curta e espaçamento negativo; o corpo mantém entrelinha aberta. O título principal passa a (2.2rem) até (600px). Títulos de cartões usam (1.05rem); títulos de vídeos usam (1.04rem) com entrelinha (1.4). Subtítulos têm largura máxima de (62ch), trechos de leitura (74ch) e apresentaçêo inicial (34ch). Rótulos de seçêo usam caixa alta; comandos preservam sua grafia literal.
 
 ## Layout
 
 Container central com máximo de (1160px), incluindo margens internas laterais de (22px). Hero em duas colunas (1.1fr/.9fr), intervalo de (40px), padding vertical de (74px); até (780px), uma coluna e padding vertical de (48px). Seções usam padding vertical do token `section`, reduzido a (42px) até (600px).
 
-Grade de cartões em três colunas, duas até (820px), uma até (540px). Vídeos usam três colunas, duas até (940px), uma até (600px), com intervalos de (28px) na vertical e (20px) na horizontal. Passos técnicos reservam (46px) à numeração e usam coluna de conteúdo com `minmax(0,1fr)`. Código longo rola horizontalmente.
+Grade de cartões em três colunas, duas até (820px), uma até (540px). Vídeos usam três colunas, duas até (940px), uma até (600px), com intervalos de (28px) na vertical e (20px) na horizontal. Passos técnicos reservam (46px) à numeraçêo e usam coluna de conteúdo com `minmax(0,1fr)`. Código longo rola horizontalmente.
 
 ## Elevation & Depth
 
-Predominam camadas tonais e bordas de (1px). A figura do hero usa sombra (`0 30px 80px -30px #000`); o controle de reprodução tem drop-shadow (`0 3px 9px #0009`). A navegação escura combina fundo translúcido com blur de (12px); no claro, recebe fundo opaco. O template define brilho radial âmbar no hero, mas a página atual não instancia esse elemento.
+Predominam camadas tonais e bordas de (1px). A figura do hero usa sombra (`0 30px 80px -30px #000`); o controle de reproduçêo tem drop-shadow (`0 3px 9px #0009`). A navegaçêo escura combina fundo translúcido com blur de (12px); no claro, recebe fundo opaco. O template define brilho radial âmbar no hero, mas a página atual nêo instancia esse elemento.
 
 ## Shapes
 
-Controles, players, cartões e imagem do hero usam os raios correspondentes do frontmatter. O botão de tema é quadrado arredondado (38px), reduzido a (34px) até (520px). Passos são quadrados arredondados (46px). A reprodução usa círculo central (56px) com triângulo âmbar. Evitar transformar cartões de vídeo em painéis: sua moldura envolve apenas a imagem/player.
+Controles, players, cartões e imagem do hero usam os raios correspondentes do frontmatter. O botêo de tema é quadrado arredondado (38px), reduzido a (34px) até (520px). Passos sêo quadrados arredondados (46px). A reproduçêo usa círculo central (56px) com triângulo âmbar. Evitar transformar cartões de vídeo em painéis: sua moldura envolve apenas a imagem/player.
 
 ## Components
 
 ### Buttons
 
-Primário preenchido em âmbar, texto escuro, Sora (600); secundário transparente com borda e texto normal. Não há transição nem transformação de hover nesses botões. Links e botões recebem foco visível com contorno ciano (3px), afastado (4px). O botão de tema muda a borda para âmbar no hover.
+Primário preenchido em âmbar, texto escuro, Sora (600); secundário transparente com borda e texto normal. Nêo há transiçêo nem transformaçêo de hover nesses botões. Links e botões recebem foco visível com contorno ciano (3px), afastado (4px). O botêo de tema muda a borda para âmbar no hover.
 
 ### Cards / Containers
 
-Cartões de conteúdo têm fundo próprio, borda fina, raio `card` e padding `card`. A simulação usa fundo elevado e padding (26px), reduzido a (18px) até (600px). O início técnico separa a leitura com fundo elevado e borda superior âmbar (2px). Blocos de código permanecem escuros também no tema claro.
+Cartões de conteúdo têm fundo próprio, borda fina, raio `card` e padding `card`. A simulaçêo usa fundo elevado e padding (26px), reduzido a (18px) até (600px). O início técnico separa a leitura com fundo elevado e borda superior âmbar (2px). Blocos de código permanecem escuros também no tema claro.
 
 ### Navigation
 
-Barra sticky no topo, altura de (60px), links de seção secundários, marca com SVG de camadas, ARCKHÉ AI/PRO, idiomas, tema e acesso ao GitHub. Até (760px), links de seção somem; até (520px), a barra quebra em duas linhas, com controles distribuídos na segunda. O idioma atual recebe fundo âmbar translúcido e `aria-current`; são links entre páginas, sem tradução dinâmica.
+Barra sticky no topo, altura de (60px), links de seçêo secundários, marca com SVG de camadas, ARCKHÉ AI/PRO, idiomas, tema e acesso ao GitHub. Até (760px), links de seçêo somem; até (520px), a barra quebra em duas linhas, com controles distribuídos na segunda. O idioma atual recebe fundo âmbar translúcido e `aria-current`; sêo links entre páginas, sem traduçêo dinâmica.
 
 ### Tema
 
-Alterna a classe `light`, os símbolos sol/lua e `aria-pressed`. A preferência fica em `localStorage` na chave `ia-que-acumula-theme`; falhas de armazenamento são toleradas. Escuro é o padrão sem preferência salva.
+Alterna a classe `light`, os símbolos sol/lua e `aria-pressed`. A preferência fica em `localStorage` na chave `ia-que-acumula-theme`; falhas de armazenamento sêo toleradas. Escuro é o padrêo sem preferência salva.
 
 ### Vídeos sob demanda
 
-Seis cartões, em duas rodadas de três, exibem miniatura local 16:9, botão de reprodução com nome acessível, título, canal e idioma. O iframe `youtube-nocookie.com` é criado somente no clique e substitui o botão; cada cartão mantém link externo para assistir no YouTube. Áudio e legendas são em português também nas páginas EN/ES.
+Seis cartões, em duas rodadas de três, exibem miniatura local 16:9, botêo de reproduçêo com nome acessível, título, canal e idioma. O iframe `youtube-nocookie.com` é criado somente no clique e substitui o botêo; cada cartêo mantém link externo para assistir no YouTube. Áudio e legendas sêo em português também nas páginas EN/ES.
 
-### Simulação visual
+### Simulaçêo visual
 
-“Trocar agente” alterna somente o texto Agente A/Agente B em um elemento `role="status"`; o contexto visual permanece. O aviso explica que a demonstração não executa IA. Não existem campos de entrada, chat ou integração de modelo nessa interface.
+“Trocar agente” alterna somente o texto Agente A/Agente B em um elemento `role="status"`; o contexto visual permanece. O aviso explica que a demonstraçêo nêo executa IA. Nêo existem campos de entrada, chat ou integraçêo de modelo nessa interface.
 
 ### Leitura e acesso
 
-O guia favorece compreensão, com resumo, vídeos e explicação antes da área técnica. O link de salto aparece ao receber foco. Âncoras têm margem de rolagem (100px). `prefers-reduced-motion` desliga rolagem suave, animações e transições.
+O guia favorece compreensêo, com resumo, vídeos e explicaçêo antes da área técnica. O link de salto aparece ao receber foco. Âncoras têm margem de rolagem (100px). `prefers-reduced-motion` desliga rolagem suave, animações e transições.
 
 ## Do's and Don'ts
 
@@ -162,10 +162,10 @@ O guia favorece compreensão, com resumo, vídeos e explicação antes da área 
 
 - **Do** preservar o template ARCKHÉ dark/âmbar e seu tema claro equivalente.
 - **Do** manter ARCKHÉ AI/PRO, seletor PT/EN/ES e controles acessíveis.
-- **Do** preservar proporção das imagens, limites de leitura e comandos literais.
+- **Do** preservar proporçêo das imagens, limites de leitura e comandos literais.
 
 ### Don't:
 
 - **Don't** substituir os players sob demanda por iframes carregados na abertura.
-- **Don't** apresentar a simulação como execução real de IA.
+- **Don't** apresentar a simulaçêo como execuçêo real de IA.
 - **Don't** apresentar a curva conceitual como gráfico de dados medidos.

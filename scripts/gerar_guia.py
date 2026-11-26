@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Gera PT/EN/ES com o CSS do template ARCKHÉ; não chama modelos ou APIs."""
+"""Gera PT/EN/ES com o CSS do template ARCKHÉ; nêo chama modelos ou APIs."""
 from pathlib import Path
 import json,re,html,shutil
 ROOT=Path(__file__).resolve().parent.parent
@@ -38,7 +38,7 @@ for lang in ['pt','en','es']:
  body+=step(1,'step1Title','step1Text','git clone https://github.com/linnoff88-dev/ia-que-acumula.git\ncd ia-que-acumula')
  body+=step(2,'step2Title','step2Text','python3 jarvis.py novo meu-jarvis\npython3 jarvis.py pacote meu-jarvis > pedido.txt')
  body+=step(3,'step3Title','step3Text')
- body+=f'<h3>{text("expectedTitle")}</h3><pre><code>Ana | revisar proposta | sexta\nBruno | confirmar reunião | pendente</code></pre><p class="mut reading">{text("expectedNote")}</p>'
+ body+=f'<h3>{text("expectedTitle")}</h3><pre><code>Ana | revisar proposta | sexta\nBruno | confirmar reuniêo | pendente</code></pre><p class="mut reading">{text("expectedNote")}</p>'
  body+=step(4,'step4Title','step4Text','python3 jarvis.py provar meu-jarvis meu-jarvis/resultado.md')
  body+=step(5,'step5Title','step5Text','python3 jarvis.py incorporar meu-jarvis /caminho/do/repo --nome ferramenta-1 --aprendizado "Guardar uma prova antes de incorporar"')
  body+=f'''</div></section><section id="testes"><div class="wrap"><h2>{text('testTitle')}</h2><p class="sub">{text('testText')}</p><pre><code>python3 -m unittest -v test_kit.py</code></pre></div></section></div><section id="fontes"><div class="wrap"><h2>{text('sourcesTitle')}</h2><p class="reading">{text('sourcesText')}</p><div class="source-links"><a href="{doc}FICHA-EXECUTIVA.md">{text('executiveFile')}</a><a href="{doc}COMECE-POR-AQUI.md">{text('startFile')}</a><a href="{doc}FONTES.md">{text('sourceFile')}</a></div></div></section></main><footer><div class="wrap"><p>{text('footer')}</p><p>{text('name')} · v1.1.0 · <a href="{REPO}">GitHub</a> · <a href="https://ARCKHÉ AI" target="_blank" rel="noopener">ARCKHÉ AI</a> · <a href="https://ARCKHÉ.pro" target="_blank" rel="noopener">ARCKHÉ.PRO</a></p></div></footer>'''
@@ -76,7 +76,7 @@ python3 jarvis.py pacote meu-jarvis > pedido.txt
 
 ```text
 Ana | revisar proposta | sexta
-Bruno | confirmar reunião | pendente
+Bruno | confirmar reuniêo | pendente
 ```
 
 {t['expectedNote']}

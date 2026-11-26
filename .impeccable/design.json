@@ -336,25 +336,25 @@
   },
   "components": [
     {
-      "name": "Botão primário",
+      "name": "Botêo primário",
       "kind": "button",
-      "description": "Ação principal, como acesso ao GitHub.",
+      "description": "Açêo principal, como acesso ao GitHub.",
       "html": "<a class=\"ds-primary\" href=\"#\">GitHub</a>",
       "css": ".ds-primary{font-family:Sora,sans-serif;font-weight:600;padding:.6em 1.05em;border-radius:10px;display:inline-block;text-decoration:none;background:var(--amb,#E2A23B);color:#1a1206}.ds-primary:focus-visible{outline:3px solid var(--sky,#38bdf8);outline-offset:4px}",
       "refersTo": "button-primary"
     },
     {
-      "name": "Botão secundário",
+      "name": "Botêo secundário",
       "kind": "button",
-      "description": "Download ou troca do agente na simulação.",
+      "description": "Download ou troca do agente na simulaçêo.",
       "html": "<button class=\"ds-ghost\" type=\"button\">Trocar agente</button>",
       "css": ".ds-ghost{font-family:Sora,sans-serif;font-weight:600;padding:.6em 1.05em;border-radius:10px;display:inline-block;text-decoration:none;background:transparent;color:var(--txt,#e9e9ee);border:1px solid var(--line,#272730);cursor:pointer}.ds-ghost:focus-visible{outline:3px solid var(--sky,#38bdf8);outline-offset:4px}",
       "refersTo": "button-ghost"
     },
     {
-      "name": "Cartão",
+      "name": "Cartêo",
       "kind": "card",
-      "description": "Organiza uma explicação curta.",
+      "description": "Organiza uma explicaçêo curta.",
       "html": "<article class=\"ds-card\"><h3>Escolha um resultado</h3><p>Defina o que precisa aparecer.</p></article>",
       "css": ".ds-card{background:var(--card,#16161e);color:var(--txt,#e9e9ee);border:1px solid var(--line,#272730);border-radius:14px;padding:20px}.ds-card h3{font:700 1.05rem/1.15 Sora,sans-serif;margin:0 0 .4em}.ds-card p{font:.92rem/1.65 Inter,system-ui,sans-serif;color:var(--mut,#9a9aa6);margin:0}",
       "refersTo": "card"
@@ -376,35 +376,35 @@
     {
       "name": "Rótulo técnico",
       "kind": "chip",
-      "description": "Marcador de seção em caixa alta.",
+      "description": "Marcador de seçêo em caixa alta.",
       "html": "<span class=\"ds-chip\">Parte técnica</span>",
       "css": ".ds-chip{display:inline-block;font:600 .72rem Sora,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--amb,#E2A23B)}"
     },
     {
       "name": "Guia de leitura",
       "kind": "custom",
-      "description": "Modo da superfície guia: Read. Resumo e explicação precedem o exercício técnico.",
+      "description": "Modo da superfície guia: Read. Resumo e explicaçêo precedem o exercício técnico.",
       "html": "<div class=\"ds-reading\"><h2>Em resumo</h2><p>Uma base de trabalho que conserva seu aprendizado.</p></div>",
       "css": ".ds-reading{max-width:74ch;color:var(--txt,#e9e9ee);font:16px/1.65 Inter,system-ui,sans-serif}.ds-reading h2{font:800 clamp(1.5rem,3.4vw,2.1rem)/1.15 Sora,sans-serif;letter-spacing:-.02em;margin:0}.ds-reading p{margin:1em 0}"
     }
   ],
   "narrative": {
     "northStar": "Guia ARCKHÉ dark/âmbar",
-    "overview": "Documentação do sistema já implementado, preservando o template projetos-landing-guia fixado pelo usuário. Superfícies escuras, títulos geométricos e acentos âmbar organizam textos, imagens explicativas e exercícios; o tema claro mantém os mesmos papéis visuais. A expressão acima descreve o template existente, sem propor uma nova identidade.",
+    "overview": "Documentaçêo do sistema já implementado, preservando o template projetos-landing-guia fixado pelo usuário. Superfícies escuras, títulos geométricos e acentos âmbar organizam textos, imagens explicativas e exercícios; o tema claro mantém os mesmos papéis visuais. A expressêo acima descreve o template existente, sem propor uma nova identidade.",
     "keyCharacteristics": [
       "Hierarquia tipográfica Sora/Inter, com monoespaçada nos comandos.",
       "Painéis com borda fina, cantos arredondados e imagens grandes.",
-      "Identidade ARCKHÉ AI/PRO e navegação PT/EN/ES persistentes."
+      "Identidade ARCKHÉ AI/PRO e navegaçêo PT/EN/ES persistentes."
     ],
     "rules": [],
     "dos": [
       "**Do** preservar o template ARCKHÉ dark/âmbar e seu tema claro equivalente.",
       "**Do** manter ARCKHÉ AI/PRO, seletor PT/EN/ES e controles acessíveis.",
-      "**Do** preservar proporção das imagens, limites de leitura e comandos literais."
+      "**Do** preservar proporçêo das imagens, limites de leitura e comandos literais."
     ],
     "donts": [
       "**Don't** substituir os players sob demanda por iframes carregados na abertura.",
-      "**Don't** apresentar a simulação como execução real de IA.",
+      "**Don't** apresentar a simulaçêo como execuçêo real de IA.",
       "**Don't** apresentar a curva conceitual como gráfico de dados medidos."
     ]
   }

@@ -8,12 +8,12 @@ class Kit(unittest.TestCase):
   self.temp=tempfile.TemporaryDirectory(); self.addCleanup(self.temp.cleanup)
   self.base=Path(self.temp.name); self.root=self.base/'jarvis'; jarvis.create(self.root)
  def test_preserva_sistema_existente(self):
-  (self.root/'MEMORIA.md').write_text('decisão importante')
+  (self.root/'MEMORIA.md').write_text('decisêo importante')
   with self.assertRaises(ValueError): jarvis.create(self.root)
-  self.assertEqual((self.root/'MEMORIA.md').read_text(),'decisão importante')
+  self.assertEqual((self.root/'MEMORIA.md').read_text(),'decisêo importante')
  def test_pacote_leva_regras_e_tarefa(self):
   text=jarvis.package(self.root)
-  self.assertIn('Não inventar',text); self.assertIn('Bruno',text)
+  self.assertIn('Nêo inventar',text); self.assertIn('Bruno',text)
  def test_repo_e_catalogado_sem_executar(self):
   repo=self.base/'repo';repo.mkdir(); (repo/'README.md').write_text('Exemplo');(repo/'executar.sh').write_text('touch PROIBIDO')
   jarvis.incorporate(self.root,repo,'exemplo','fila')
@@ -27,7 +27,7 @@ class Kit(unittest.TestCase):
   jarvis.incorporate(self.root,repo,'exemplo','x')
   with self.assertRaises(ValueError): jarvis.incorporate(self.root,repo,'exemplo','x')
  def test_prova_aceita_exemplo_e_recusa_prazo_inventado(self):
-  result=self.root/'resultado.md';result.write_text('Ana | revisar proposta | sexta\nBruno | confirmar reunião | pendente\n')
+  result=self.root/'resultado.md';result.write_text('Ana | revisar proposta | sexta\nBruno | confirmar reuniêo | pendente\n')
   self.assertTrue(jarvis.prove(self.root,result)['passou'])
   result.write_text('Ana | sexta\nBruno | segunda\n')
   self.assertFalse(jarvis.prove(self.root,result)['passou'])

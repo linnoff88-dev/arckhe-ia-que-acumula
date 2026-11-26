@@ -6,44 +6,44 @@
 </div>
 
 
-**[PortuguÃªs](README.md) Â· [English](README.en.md) Â· [EspaÃ±ol](README.es.md)**
+**[PortuguêÂªs](README.md) êÂ· [English](README.en.md) êÂ· [EspaêÂ±ol](README.es.md)**
 
-[![Seu Jarvis evolui com vocÃª](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/
+[![Seu Jarvis evolui com vocêÂª](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/
 
-## O que Ã©
+## O que êÂ©
 
-Um Jarvis Ã© um assistente pessoal de IA que vocÃª organiza para o seu trabalho. IA que acumula Ã© um kit de estudo e prÃ¡tica para quem quer comeÃ§ar o prÃ³prio assistente ou melhorar os agentes que jÃ¡ usa. Ele ajuda a guardar instruÃ§Ãµes em arquivos, estudar uma peÃ§a da pasta de um projeto e conferir uma tarefa pequena. Assim, vocÃª pode reaproveitar sua base quando trocar de ferramenta. Os vÃ­deos explicam a ideia antes da parte tÃ©cnica; o exercÃ­cio usa um agente que vocÃª jÃ¡ tenha.
+Um Jarvis êÂ© um assistente pessoal de IA que vocêÂª organiza para o seu trabalho. IA que acumula êÂ© um kit de estudo e prêÂ¡tica para quem quer comeêÂ§ar o prêÂ³prio assistente ou melhorar os agentes que jêÂ¡ usa. Ele ajuda a guardar instruêÂ§êÂµes em arquivos, estudar uma peêÂ§a da pasta de um projeto e conferir uma tarefa pequena. Assim, vocêÂª pode reaproveitar sua base quando trocar de ferramenta. Os vêÂ­deos explicam a ideia antes da parte têÂ©cnica; o exercêÂ­cio usa um agente que vocêÂª jêÂ¡ tenha.
 
-**Guia de uso com os seis vÃ­deos: https://linnoff88-dev.github.io/
+**Guia de uso com os seis vêÂ­deos: https://linnoff88-dev.github.io/
 
-VersÃ£o: 1.1.0 Â· Python 3.10+ Â· MIT
+VersêÂ£o: 1.1.0 êÂ· Python 3.10+ êÂ· MIT
 
-## VÃ­deos em portuguÃªs
+## VêÂ­deos em portuguêÂªs
 
-- [VocÃª estÃ¡ aprendendo IA para construir ou para depender?](https://www.youtube.com/watch?v=vB_O6xsU3l8)
+- [VocêÂª estêÂ¡ aprendendo IA para construir ou para depender?](https://www.youtube.com/watch?v=vB_O6xsU3l8)
 - [Seu agente muda de ferramenta e esquece tudo? Construa um Jarvis que evolui](https://www.youtube.com/watch?v=h_-Hup9KPvA)
-- [VocÃª consegue comeÃ§ar seu prÃ³prio Jarvis com uma tarefa simples](https://www.youtube.com/watch?v=dKIzL6vfJuI)
-- [Executivos vÃ£o suplicar por este conhecimento? Minha visÃ£o para depois de 2027](https://www.youtube.com/watch?v=u5r1WbLCECA)
+- [VocêÂª consegue comeêÂ§ar seu prêÂ³prio Jarvis com uma tarefa simples](https://www.youtube.com/watch?v=dKIzL6vfJuI)
+- [Executivos vêÂ£o suplicar por este conhecimento? Minha visêÂ£o para depois de 2027](https://www.youtube.com/watch?v=u5r1WbLCECA)
 - [O executivo vai pedir resultado: seu agente consegue provar?](https://www.youtube.com/watch?v=z43_SC4TXqI)
 - [Depois de 2027, quem vai conseguir mostrar o que sabe fazer com IA?](https://www.youtube.com/watch?v=mpg1y5G99SQ)
 
 ## Primeiro uso
 
-Para executar o kit, use Python 3.10 ou mais recente e um terminal. Para a parte de IA, use um agente ao qual vocÃª jÃ¡ tenha acesso. Os comandos abaixo usam python3, comum em Linux e macOS; no Windows, substitua esse inÃ­cio por py -3. Nenhuma chave de API Ã© necessÃ¡ria ao programa do kit.
+Para executar o kit, use Python 3.10 ou mais recente e um terminal. Para a parte de IA, use um agente ao qual vocêÂª jêÂ¡ tenha acesso. Os comandos abaixo usam python3, comum em Linux e macOS; no Windows, substitua esse inêÂ­cio por py -3. Nenhuma chave de API êÂ© necessêÂ¡ria ao programa do kit.
 
 ```bash
 python3 jarvis.py novo meu-jarvis
 python3 jarvis.py pacote meu-jarvis > pedido.txt
 ```
 
-Abra a pasta meu-jarvis no seu agente, ou copie o conteÃºdo de pedido.txt para o chat que vocÃª jÃ¡ usa. PeÃ§a: leia AGENTS.md e TAREFA.md, organize as tarefas e grave resultado.md. Se estiver usando sÃ³ um chat, copie a resposta para um arquivo chamado resultado.md dentro da pasta meu-jarvis. Depois, confira as duas linhas com a fonte.
+Abra a pasta meu-jarvis no seu agente, ou copie o conteêÂºdo de pedido.txt para o chat que vocêÂª jêÂ¡ usa. PeêÂ§a: leia AGENTS.md e TAREFA.md, organize as tarefas e grave resultado.md. Se estiver usando sêÂ³ um chat, copie a resposta para um arquivo chamado resultado.md dentro da pasta meu-jarvis. Depois, confira as duas linhas com a fonte.
 
 ```text
 Ana | revisar proposta | sexta
-Bruno | confirmar reuniÃ£o | pendente
+Bruno | confirmar reuniêÂ£o | pendente
 ```
 
-Os nomes, tarefas e os valores sexta e pendente sÃ£o literais do exercÃ­cio e permanecem em portuguÃªs nos trÃªs idiomas.
+Os nomes, tarefas e os valores sexta e pendente sêÂ£o literais do exercêÂ­cio e permanecem em portuguêÂªs nos trêÂªs idiomas.
 
 ```bash
 python3 jarvis.py provar meu-jarvis meu-jarvis/resultado.md
@@ -51,25 +51,25 @@ python3 jarvis.py provar meu-jarvis meu-jarvis/resultado.md
 
 ## Escopo do conferidor
 
-Rode o conferidor depois de salvar a resposta em resultado.md. Ele precisa encontrar Ana, Bruno, sexta associada a Ana e pendente associado a Bruno. CÃ³digo de saÃ­da 0 indica que encontrou essas marcas; nÃ£o Ã© uma validaÃ§Ã£o geral de qualquer resposta de IA.
+Rode o conferidor depois de salvar a resposta em resultado.md. Ele precisa encontrar Ana, Bruno, sexta associada a Ana e pendente associado a Bruno. CêÂ³digo de saêÂ­da 0 indica que encontrou essas marcas; nêÂ£o êÂ© uma validaêÂ§êÂ£o geral de qualquer resposta de IA.
 
-Use um repositÃ³rio que jÃ¡ esteja na sua mÃ¡quina. Troque /caminho/do/repo pelo caminho real. O registro fica aguardando revisÃ£o; peÃ§a ao agente que explique requisitos, licenÃ§a e uma mudanÃ§a pequena antes de instalar ou executar algo.
+Use um repositêÂ³rio que jêÂ¡ esteja na sua mêÂ¡quina. Troque /caminho/do/repo pelo caminho real. O registro fica aguardando revisêÂ£o; peêÂ§a ao agente que explique requisitos, licenêÂ§a e uma mudanêÂ§a pequena antes de instalar ou executar algo.
 
 ```bash
 python3 jarvis.py incorporar meu-jarvis /caminho/do/repo --nome ferramenta-1 --aprendizado "Guardar uma prova antes de incorporar"
 ```
 
-## ConferÃªncia do prÃ³prio kit
+## ConferêÂªncia do prêÂ³prio kit
 
-Os sete testes verificam preservaÃ§Ã£o de arquivos, pacote de contexto, incorporaÃ§Ã£o sem execuÃ§Ã£o, nomes seguros, repositÃ³rio sem README, link simbÃ³lico e o exemplo positivo/negativo. O pacote publicado tambÃ©m foi extraÃ­do e executado em uma pasta limpa.
+Os sete testes verificam preservaêÂ§êÂ£o de arquivos, pacote de contexto, incorporaêÂ§êÂ£o sem execuêÂ§êÂ£o, nomes seguros, repositêÂ³rio sem README, link simbêÂ³lico e o exemplo positivo/negativo. O pacote publicado tambêÂ©m foi extraêÂ­do e executado em uma pasta limpa.
 
 ```bash
 python3 -m unittest -v test_kit.py
 ```
 
-A curva exponencial Ã© uma ilustraÃ§Ã£o conceitual em portuguÃªs, sem escala numÃ©rica, datas ou previsÃ£o medida. Ela representa a ideia de aceleraÃ§Ã£o; nÃ£o demonstra que toda capacidade de IA cresce assim.
+A curva exponencial êÂ© uma ilustraêÂ§êÂ£o conceitual em portuguêÂªs, sem escala numêÂ©rica, datas ou previsêÂ£o medida. Ela representa a ideia de aceleraêÂ§êÂ£o; nêÂ£o demonstra que toda capacidade de IA cresce assim.
 
-A disputa por profissionais depois de 2027 Ã© a visÃ£o do Nei sobre um cenÃ¡rio possÃ­vel, sem garantia de emprego ou renda.
+A disputa por profissionais depois de 2027 êÂ© a visêÂ£o do Nei sobre um cenêÂ¡rio possêÂ­vel, sem garantia de emprego ou renda.
 
 ---
 

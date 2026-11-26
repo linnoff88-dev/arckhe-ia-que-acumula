@@ -34,7 +34,7 @@ Abre la carpeta meu-jarvis en tu agente, o copia el contenido de pedido.txt en e
 
 ```text
 Ana | revisar proposta | sexta
-Bruno | confirmar reunião | pendente
+Bruno | confirmar reuniêo | pendente
 ```
 
 Los nombres, las tareas y los valores sexta y pendente son literales del ejercicio y permanecen en portugués en los tres idiomas.

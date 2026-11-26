@@ -34,7 +34,7 @@ Open the meu-jarvis folder in your agent, or copy the contents of pedido.txt int
 
 ```text
 Ana | revisar proposta | sexta
-Bruno | confirmar reunião | pendente
+Bruno | confirmar reuniêo | pendente
 ```
 
 The names, tasks, and values sexta and pendente are literal values from the exercise and remain in Portuguese in all three languages.
