@@ -2,7 +2,7 @@
 
 **[Português](README.md) · [English](README.en.md) · [Español](README.es.md)**
 
-[![Seu Jarvis evolui com você](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ia-que-acumula/guia/)
+[![Seu Jarvis evolui com você](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ia-que-acumula/guia/index.html)
 
 ## O que é
 
