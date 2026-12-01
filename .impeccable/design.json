@@ -340,7 +340,7 @@
       "kind": "button",
       "description": "Açêo principal, como acesso ao GitHub.",
       "html": "<a class=\"ds-primary\" href=\"#\">GitHub</a>",
-      "css": ".ds-primary{font-family:Sora,sans-serif;font-weight:600;padding:.6em 1.05em;border-radius:10px;display:inline-block;text-decoration:none;background:var(--amb,#E2A23B);color:#1a1206}.ds-primary:focus-visible{outline:3px solid var(--sky,#38bdf8);outline-offset:4px}",
+      "css": ".ds-primary{font-family:Sora,sans-serif;font-weight:600;padding:.6em 1.05em;border-radius:10px;display:inline-block;text-decoration:none;background:var(--amb,#6C67BD);color:#1a1206}.ds-primary:focus-visible{outline:3px solid var(--sky,#697B93);outline-offset:4px}",
       "refersTo": "button-primary"
     },
     {
@@ -348,7 +348,7 @@
       "kind": "button",
       "description": "Download ou troca do agente na simulaçêo.",
       "html": "<button class=\"ds-ghost\" type=\"button\">Trocar agente</button>",
-      "css": ".ds-ghost{font-family:Sora,sans-serif;font-weight:600;padding:.6em 1.05em;border-radius:10px;display:inline-block;text-decoration:none;background:transparent;color:var(--txt,#e9e9ee);border:1px solid var(--line,#272730);cursor:pointer}.ds-ghost:focus-visible{outline:3px solid var(--sky,#38bdf8);outline-offset:4px}",
+      "css": ".ds-ghost{font-family:Sora,sans-serif;font-weight:600;padding:.6em 1.05em;border-radius:10px;display:inline-block;text-decoration:none;background:transparent;color:var(--txt,#e8e6e0);border:1px solid var(--line,#26263a);cursor:pointer}.ds-ghost:focus-visible{outline:3px solid var(--sky,#697B93);outline-offset:4px}",
       "refersTo": "button-ghost"
     },
     {
@@ -356,7 +356,7 @@
       "kind": "card",
       "description": "Organiza uma explicaçêo curta.",
       "html": "<article class=\"ds-card\"><h3>Escolha um resultado</h3><p>Defina o que precisa aparecer.</p></article>",
-      "css": ".ds-card{background:var(--card,#16161e);color:var(--txt,#e9e9ee);border:1px solid var(--line,#272730);border-radius:14px;padding:20px}.ds-card h3{font:700 1.05rem/1.15 Sora,sans-serif;margin:0 0 .4em}.ds-card p{font:.92rem/1.65 Inter,system-ui,sans-serif;color:var(--mut,#9a9aa6);margin:0}",
+      "css": ".ds-card{background:var(--card,#1a1a2e);color:var(--txt,#e8e6e0);border:1px solid var(--line,#26263a);border-radius:14px;padding:20px}.ds-card h3{font:700 1.05rem/1.15 Sora,sans-serif;margin:0 0 .4em}.ds-card p{font:.92rem/1.65 Inter,system-ui,sans-serif;color:var(--mut,#9a97a8);margin:0}",
       "refersTo": "card"
     },
     {
@@ -364,28 +364,28 @@
       "kind": "nav",
       "description": "Links PT/EN/ES; idioma atual com destaque.",
       "html": "<nav class=\"ds-lang\" aria-label=\"Language\"><a href=\"#\" aria-current=\"page\">PT</a><a href=\"#\">EN</a><a href=\"#\">ES</a></nav>",
-      "css": ".ds-lang{display:inline-flex;gap:2px;font:.78rem Sora,sans-serif}.ds-lang a{color:var(--mut,#9a9aa6);padding:.2em .45em;border-radius:6px;text-decoration:none}.ds-lang [aria-current]{color:var(--amb,#E2A23B);background:rgba(226,162,59,.12)}.ds-lang a:focus-visible{outline:3px solid var(--sky,#38bdf8);outline-offset:4px}"
+      "css": ".ds-lang{display:inline-flex;gap:2px;font:.78rem Sora,sans-serif}.ds-lang a{color:var(--mut,#9a97a8);padding:.2em .45em;border-radius:6px;text-decoration:none}.ds-lang [aria-current]{color:var(--amb,#6C67BD);background:rgba(226,162,59,.12)}.ds-lang a:focus-visible{outline:3px solid var(--sky,#697B93);outline-offset:4px}"
     },
     {
       "name": "Tema",
       "kind": "button",
       "description": "Alternância clara/escura; estado ilustrado sem JavaScript.",
       "html": "<button class=\"ds-theme\" type=\"button\" aria-label=\"Alternar tema claro e escuro\" aria-pressed=\"false\">☀</button>",
-      "css": ".ds-theme{background:var(--bg2,#14141b);border:1px solid var(--line,#272730);color:var(--txt,#e9e9ee);width:38px;height:38px;border-radius:10px;cursor:pointer;font-size:1.05rem}.ds-theme:hover{border-color:var(--amb,#E2A23B)}.ds-theme:focus-visible{outline:3px solid var(--sky,#38bdf8);outline-offset:4px}"
+      "css": ".ds-theme{background:var(--bg2,#14141f);border:1px solid var(--line,#26263a);color:var(--txt,#e8e6e0);width:38px;height:38px;border-radius:10px;cursor:pointer;font-size:1.05rem}.ds-theme:hover{border-color:var(--amb,#6C67BD)}.ds-theme:focus-visible{outline:3px solid var(--sky,#697B93);outline-offset:4px}"
     },
     {
       "name": "Rótulo técnico",
       "kind": "chip",
       "description": "Marcador de seçêo em caixa alta.",
       "html": "<span class=\"ds-chip\">Parte técnica</span>",
-      "css": ".ds-chip{display:inline-block;font:600 .72rem Sora,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--amb,#E2A23B)}"
+      "css": ".ds-chip{display:inline-block;font:600 .72rem Sora,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--amb,#6C67BD)}"
     },
     {
       "name": "Guia de leitura",
       "kind": "custom",
       "description": "Modo da superfície guia: Read. Resumo e explicaçêo precedem o exercício técnico.",
       "html": "<div class=\"ds-reading\"><h2>Em resumo</h2><p>Uma base de trabalho que conserva seu aprendizado.</p></div>",
-      "css": ".ds-reading{max-width:74ch;color:var(--txt,#e9e9ee);font:16px/1.65 Inter,system-ui,sans-serif}.ds-reading h2{font:800 clamp(1.5rem,3.4vw,2.1rem)/1.15 Sora,sans-serif;letter-spacing:-.02em;margin:0}.ds-reading p{margin:1em 0}"
+      "css": ".ds-reading{max-width:74ch;color:var(--txt,#e8e6e0);font:16px/1.65 Inter,system-ui,sans-serif}.ds-reading h2{font:800 clamp(1.5rem,3.4vw,2.1rem)/1.15 Sora,sans-serif;letter-spacing:-.02em;margin:0}.ds-reading p{margin:1em 0}"
     }
   ],
   "narrative": {

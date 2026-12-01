@@ -3,8 +3,8 @@
 from pathlib import Path
 import json,re,html,shutil
 ROOT=Path(__file__).resolve().parent.parent
-URL='https://linnoff88-dev.github.io/
-REPO='https://github.com/linnoff88-dev/ia-que-acumula'
+URL='https://linnoff88-dev.github.io/arckhe-ia-que-acumula/
+REPO='https://github.com/linnoff88-dev/arckhe-ia-que-acumula'
 ZIP=REPO+'/archive/refs/heads/main.zip'
 E=lambda x:html.escape(str(x),quote=True)
 css=(ROOT/'scripts/template-base.css').read_text()
@@ -25,7 +25,7 @@ for lang in ['pt','en','es']:
  for i,it in enumerate(items):
   pub=it;vid=pub['id'];assert re.fullmatch('[A-Za-z0-9_-]{11}',vid)
   title=t['videoTitles'][i];profile={'lives11':'channelStrategic','lives7':'channelAgents','lives3':'channelBeginner'}[it['canal']]
-  cards.append(f'''<article class="video-card" data-video-id="{vid}"><div class="player"><button class="play" type="button" data-play="{vid}" aria-label="{text('loadVideo')}: {E(title)}"><img src="{a}video-{it['key']}.jpg" alt="" width="640" height="360" loading="lazy"><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="27" fill="#0c0c10" stroke="#E2A23B" stroke-width="2"/><path d="M23 17L40 28 23 39Z" fill="#E2A23B"/></svg></button></div><p>{it['canal'].upper()} · {text(profile)}</p><h3>{E(title)}</h3><p class="video-language">{text('videoLanguage')}</p><a href="{E(pub['url'])}" target="_blank" rel="noopener">{text('watch')}</a></article>''')
+  cards.append(f'''<article class="video-card" data-video-id="{vid}"><div class="player"><button class="play" type="button" data-play="{vid}" aria-label="{text('loadVideo')}: {E(title)}"><img src="{a}video-{it['key']}.jpg" alt="" width="640" height="360" loading="lazy"><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="27" fill="#0a0a14" stroke="#6C67BD" stroke-width="2"/><path d="M23 17L40 28 23 39Z" fill="#6C67BD"/></svg></button></div><p>{it['canal'].upper()} · {text(profile)}</p><h3>{E(title)}</h3><p class="video-language">{text('videoLanguage')}</p><a href="{E(pub['url'])}" target="_blank" rel="noopener">{text('watch')}</a></article>''')
  icon='<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m3 7 9-4 9 4-9 4-9-4Zm0 5 9 4 9-4M3 17l9 4 9-4"/></svg>'
  body=f'''<a class="skip" href="#resumo">{text('summaryTitle')}</a><nav><div class="wrap"><a class="brand" href="#top">{icon}{text('name')}</a><span class="sep">|</span><span class="clubpro"><a class="ARCKHÉ" href="https://ARCKHÉ AI" target="_blank" rel="noopener">ARCKHÉ AI</a><span class="sep">−</span><a class="pro" href="https://ARCKHÉ.pro" target="_blank" rel="noopener">PRO</a></span><div class="links"><a class="sec" href="#video">{text('navVideo')}</a><a class="sec" href="#metodo">{text('navMethod')}</a><a class="sec" href="#tecnico">{text('navKit')}</a><span class="lang" aria-label="Language">{langlinks}</span><button class="tgl" id="theme" type="button" aria-label="{text('theme')}">☀</button><a class="btn" href="{REPO}" target="_blank" rel="noopener">GitHub</a></div></div></nav>
 <main id="top"><header class="hero"><div class="wrap"><div><h1><span class="amb">{text('name')}.</span><br>{text('hero')}</h1><p class="lead">{text('lead')}</p><div class="cta"><a class="btn" href="#video">{text('understand')}</a><a class="btn ghost" href="{ZIP}">{text('download')}</a></div></div><figure><img src="{a}banner{suffix}.jpg" alt="{text('bannerSub')}" width="1400" height="788" fetchpriority="high"></figure></div></header>
@@ -35,7 +35,7 @@ for lang in ['pt','en','es']:
 <section id="aceleracao"><div class="wrap"><h2>{text('graphTitle')}</h2><figure class="graph">{fig('grafico-ia-exponencial.jpg',t['graphAlt'])}<figcaption>{text('graphNote')}</figcaption></figure></div></section>
 <section id="plano"><div class="wrap"><h2>{text('actionTitle')}</h2><p class="sub">{text('actionIntro')}</p><div class="grid g3">'''+''.join(f'<div class="card"><h3>{text("action"+str(i)+"Title")}</h3><p>{text("action"+str(i)+"Text")}</p></div>' for i in [1,2,3])+f'''</div><div class="reading"><h3 style="margin-top:34px">{text('enterpriseTitle')}</h3><p>{text('enterpriseText')}</p></div></div></section>
 <div id="tecnico" class="techhead"><div class="wrap"><span class="chip">{text('technicalLabel')}</span><h2>{text('technicalTitle')}</h2><p class="mut">{text('technicalNote')}</p></div></div><div class="techzone"><section id="oque"><div class="wrap"><h2>{text('kitTitle')}</h2><p class="sub">{text('kitIntro')}</p><ol class="reading"><li>{text('cap1')}</li><li>{text('cap2')}</li><li>{text('cap3')}</li></ol></div></section><section id="pre"><div class="wrap"><h2>{text('requirementsTitle')}</h2><p class="reading">{text('requirementsText')}</p></div></section><section id="guia"><div class="wrap"><h2>{text('readmeFirst')}</h2>'''
- body+=step(1,'step1Title','step1Text','git clone https://github.com/linnoff88-dev/ia-que-acumula.git\ncd ia-que-acumula')
+ body+=step(1,'step1Title','step1Text','git clone https://github.com/linnoff88-dev/arckhe-ia-que-acumula.git\ncd ia-que-acumula')
  body+=step(2,'step2Title','step2Text','python3 jarvis.py novo meu-jarvis\npython3 jarvis.py pacote meu-jarvis > pedido.txt')
  body+=step(3,'step3Title','step3Text')
  body+=f'<h3>{text("expectedTitle")}</h3><pre><code>Ana | revisar proposta | sexta\nBruno | confirmar reuniêo | pendente</code></pre><p class="mut reading">{text("expectedNote")}</p>'
