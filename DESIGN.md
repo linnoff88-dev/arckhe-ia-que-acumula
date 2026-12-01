@@ -90,7 +90,7 @@ Documentaçêo do sistema já implementado, preservando o template projetos-land
 - Painéis com borda fina, cantos arredondados e imagens grandes.
 - Identidade ARCKHÉ AI/PRO e navegaçêo PT/EN/ES persistentes.
 
-Fontes: `guia/index.html`, `scripts/template-base.css` e `PRODUCT.md`; capturas existentes em `../output/ia-que-acumula/qa-guia/`. Esta documentaçêo registra código e evidência visual existentes, sem alterar a interface.
+Fontes: `guia/index.html`, `scripts/template-base.css` e `PRODUCT.md`; capturas existentes em `../output/arckhe-ia-que-acumula/qa-guia/`. Esta documentaçêo registra código e evidência visual existentes, sem alterar a interface.
 
 ## Colors
 
