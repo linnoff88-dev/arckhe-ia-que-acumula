@@ -8,7 +8,7 @@
 
 Um Jarvis é um assistente pessoal de IA que você organiza para o seu trabalho. IA que acumula é um kit de estudo e prática para quem quer começar o próprio assistente ou melhorar os agentes que já usa. Ele ajuda a guardar instruções em arquivos, estudar uma peça da pasta de um projeto e conferir uma tarefa pequena. Assim, você pode reaproveitar sua base quando trocar de ferramenta. Os vídeos explicam a ideia antes da parte técnica; o exercício usa um agente que você já tenha.
 
-**Guia de uso com os seis vídeos: https://linnoff88-dev.github.io/arckhe-ia-que-acumula/guia/**
+**Guia de uso com os seis vídeos: https://linnoff88-dev.github.io/arckhe-ia-que-acumula/guia/
 
 Versão: 1.1.0 · Python 3.10+ · MIT
 
